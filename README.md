@@ -1,5 +1,7 @@
 # AI Architect Agent
 
+[![CI](https://github.com/OlehDatsyk/ai-architect-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/OlehDatsyk/ai-architect-agent/actions/workflows/ci.yml)
+
 Describe a building in plain English and get back a structured architectural specification, a validated floor plan and, eventually, a procedurally generated 3D model rendered in Blender.
 
 > Generated buildings are **conceptual designs**. Nothing in this project checks compliance with UK Building Regulations or planning rules.
@@ -205,6 +207,8 @@ Every design is described by a typed `BuildingSpecification`: floors, rooms, doo
 The full schema, coordinate system and rule catalogue are in [docs/building-specification.md](docs/building-specification.md).
 
 ## Testing
+
+GitHub Actions runs the backend tests and lint, and the frontend tests, type-check and build, on every push and pull request to `main`. The optional suites below need Blender or an API key and run locally.
 
 ```bash
 # Backend: tests, and lint
