@@ -27,3 +27,6 @@ output/
 Thumbs.db
 .vscode/
 .idea/
+
+# git format-patch output
+*.patch
